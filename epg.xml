@@ -1,0 +1,59 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+
+<tv generator-info-name="MY LIVE TV">
+
+  <channel id="CGTN-Documentary">
+    <display-name>CGTN Documentary</display-name>
+  </channel>
+
+  <programme start="20261127120000 -0400"
+             stop="20261127130000 -0400"
+             channel="CGTN-Documentary">
+    <title>World Documentary</title>
+    <desc>Explore fascinating stories from around the world.</desc>
+    <category>Documentary</category>
+  </programme>
+
+  <programme start="20261127130000 -0400"
+             stop="20261127140000 -0400"
+             channel="CGTN-Documentary">
+    <title>Discover China</title>
+    <desc>Explore Chinese culture, history and landscapes.</desc>
+    <category>Documentary</category>
+  </programme>
+
+  <programme start="20261127140000 -0400"
+             stop="20261127150000 -0400"
+             channel="CGTN-Documentary">
+    <title>Nature and Wildlife</title>
+    <desc>Discover wildlife and natural wonders.</desc>
+    <category>Nature</category>
+  </programme>
+
+  <programme start="20261127150000 -0400"
+             stop="20261127160000 -0400"
+             channel="CGTN-Documentary">
+    <title>History Uncovered</title>
+    <desc>Explore important events from world history.</desc>
+    <category>History</category>
+  </programme>
+
+  <programme start="20261127160000 -0400"
+             stop="20261127170000 -0400"
+             channel="CGTN-Documentary">
+    <title>Science and Technology</title>
+    <desc>Discover scientific discoveries and innovations.</desc>
+    <category>Science</category>
+  </programme>
+
+  <programme start="20261127170000 -0400"
+             stop="20261127180000 -0400"
+             channel="CGTN-Documentary">
+    <title>People and Stories</title>
+    <desc>Stories about people, communities and cultures.</desc>
+    <category>Documentary</category>
+  </programme>
+
+</tv>
